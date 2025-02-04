@@ -19,7 +19,7 @@
 * Youtube (1') - https://www.youtube.com/watch?v=XE3K2_a2upM 
  * Youtuber [Quimiayudas](https://www.youtube.com/@Quimiayudas) - https://www.youtube.com/watch?v=L9CNyKZSsA4
 
-* TikToK- https://www.tiktok.com/@elvis_pisconte/video/7326000064860572934
-* BreakingVlad short (Tiktok, 37") - Breaking Vlad](https://www.youtube.com/@BreakingVlad) - 
+* TikToK (19") https://www.tiktok.com/@elvis_pisconte/video/7326000064860572934
+* BreakingVlad short (TikTok, 37") - Breaking Vlad](https://www.youtube.com/@BreakingVlad) - 
 * Rap de Química: https://www.youtube.com/watch?v=nRabRLhEHoY
 
