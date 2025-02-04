@@ -23,15 +23,18 @@
 * BreakingVlad short (TikTok, 37") - Breaking Vlad](https://www.youtube.com/@BreakingVlad) - 
 * Rap de Química: https://www.youtube.com/watch?v=nRabRLhEHoY
 
+<br>
+
 ### AI ChatGPT (generación Alpha)
 
 preguntas: AI - ChatGPT https://openai.com/index/chatgpt/
-	* qué es el PH
-	* describemelo con ejemplos
-	* Haz una pregunta sencilla relacionada con el PH para un examen
-	* Haz una pregunta difícil sobre PH para un examen de universidad
-	* Propon un ejercicio de química relacionado con el PH
-	* recomienda algún recurso educativo para aprender algo más sobre PH
+* qué es el PH
+* describelo con ejemplos
+* Haz una pregunta sencilla relacionada con el PH para un examen
+* Haz una pregunta difícil sobre PH para un examen de universidad
+* Propon un ejercicio de química relacionado con el PH
+* recomienda algún recurso educativo para aprender algo más sobre PH
+
 
 
 
