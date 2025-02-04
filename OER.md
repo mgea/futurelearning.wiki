@@ -2,7 +2,7 @@
 ## OER / REA - Open educational resource
 <br>
 
-Qué son los OER / CC https://es.slideshare.net/slideshow/oer-rea/31848672#2 
+Qué son los OER Vs CC https://es.slideshare.net/slideshow/oer-rea/31848672#2 
 
 Los Recursos Educativos Abiertos (OER/REA) es una de las tendencias en educación que marca la evolución de la apertura de la educación superior. Con dos grandes tendencias:
 
