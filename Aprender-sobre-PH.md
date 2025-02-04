@@ -37,6 +37,7 @@ preguntas: AI - ChatGPT https://openai.com/index/chatgpt/
 
 <br> 
 Hallazgo: 
+
 * **PhET Interactive Simulations** – Simulaciones interactivas sobre pH, ácidos y bases.  
 🔗 https://phet.colorado.edu/es/simulation/ph-scale
 
