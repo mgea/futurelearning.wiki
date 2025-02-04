@@ -4,7 +4,7 @@
 
 ### HECHOS 
 
-![LMS](https://aprendizajeenred.es/wp-content/uploads/caracteristicas-de-los.lms_.png))
+![LMS](https://aprendizajeenred.es/wp-content/uploads/caracteristicas-de-los.lms_.png)
 
 * Los **recursos docentes** está generalmente **centralizados** a través de un LMS (Learning Management System) tipo Moodle (PRADO)
 
@@ -17,4 +17,10 @@ Puntos débiles:
 
 * El contenido "está fuera", hay que "meterlo dentro"
 
+
+### INSIGHT  
+
+[[OER]]
+
+[[Creative Commons]] 
 
