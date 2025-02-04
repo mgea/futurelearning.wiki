@@ -20,7 +20,8 @@ Puntos débiles:
 
 ### INSIGHT  
 
-[[OER]]
-
-[[Creative Commons]] 
-
+* [[OER]]
+<br>
+* [[Creative Commons]] 
+<br>
+* [[Toolkits]]
