@@ -1,5 +1,6 @@
 
-### OER / REA - Open educational resource
+## OER / REA - Open educational resource
+<br>
 
 Qué son los OER / CC https://es.slideshare.net/slideshow/oer-rea/31848672#2 
 
@@ -12,11 +13,14 @@ Los Recursos Educativos Abiertos (OER/REA) es una de las tendencias en educació
 
 Recursos destacados (recopilación docente bajo proceso de curación)
 
-* GRIAL: Guía de heramientas digitales para el docente virtual (2007) http://tutoriales.grial.eu/herramientastutor2019/index.html
+* GRIAL: Guía de heramientas digitales para el docente virtual **(2007)** http://tutoriales.grial.eu/herramientastutor2019/index.html
 
-* HERRAMIENTAS Y RECURSOS DE APRENDIZAJE Definición y clasificación Guía para el profesorado, UOC  (2015)  https://www.uoc.edu/portal/_resources/ES/documents/elearncenter/guias_modelo_educativo/Guia_herramientas_y_recursos_ES.pdf
+* HERRAMIENTAS Y RECURSOS DE APRENDIZAJE Definición y clasificación Guía para el profesorado, UOC  **(2015)** https://www.uoc.edu/portal/_resources/ES/documents/elearncenter/guias_modelo_educativo/Guia_herramientas_y_recursos_ES.pdf
 
-### Buscadores de OER
+<br>
+
+# Buscadores de OER
+<br>
 
 https://biblioteca.uoc.edu/es/biblioguias/biblioguia/Buscadores-de-OER/
 
