@@ -22,6 +22,9 @@ Puntos débiles:
 
 * [[OER]]
 <br>
+
 * [[Creative Commons]] 
+
 <br>
+
 * [[Toolkits]]
