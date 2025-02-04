@@ -1,0 +1,25 @@
+## FORMAS DE APRENDER SOBRE QUíMICA: EL Ph
+
+<br>
+
+### Wikipedia  (generación X)
+- https://es.wikipedia.org/wiki/PH    
+<br>
+
+
+### Cursos (KhanAcademy)  (Generación Y)
+ 
+- Lecciones de biología https://es.khanacademy.org/science/biology/intro-to-biology 
+
+<br>
+
+### Youtube      (generación Z)
+
+* Youtuber [Breaking Vlad](https://www.youtube.com/@BreakingVlad) - https://www.youtube.com/watch?v=vIf54jqQmKU 
+* Youtube (1 min) - https://www.youtube.com/watch?v=XE3K2_a2upM 
+ * Youtuber [Quimiayudas](https://www.youtube.com/@Quimiayudas) - https://www.youtube.com/watch?v=L9CNyKZSsA4
+
+* TikToK- https://www.tiktok.com/@elvis_pisconte/video/7326000064860572934
+* BreakingVlad short (Tiktok) -
+* Rap de Química: https://www.youtube.com/watch?v=nRabRLhEHoY
+
