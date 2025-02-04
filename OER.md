@@ -27,9 +27,9 @@ https://biblioteca.uoc.edu/es/biblioguias/biblioguia/Buscadores-de-OER/
 * **OPEN CULTURE** https://www.openculture.com/
 	* **Biochemistry** — [Free Web Course](https://oli.cmu.edu/courses/biochemistry-open-free/) — Carnegie Mellon
 
-* **[Project Gutenberg]**(https://www.gutenberg.org/) Base de datos de libros electrónicos en dominio público
+* **[Project Gutenberg](https://www.gutenberg.org/)** Base de datos de libros electrónicos en dominio público
 
-* **[OER Commons]**(https://oercommons.org/) OER Commons is a public digital library of open educational resources. Explore, create, and collaborate with educators around the world to improve curriculum.
+* **[OER Commons](https://oercommons.org/)** OER Commons is a public digital library of open educational resources. Explore, create, and collaborate with educators around the world to improve curriculum.
 	* ie: PH, Physical sciences, all levels - > https://oercommons.org/courseware/lesson/95028
 
 
