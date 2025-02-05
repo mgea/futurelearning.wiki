@@ -4,9 +4,9 @@ Reflexiones sobre metodología y recursos de aprendizaje
 
 # Contenido:
 
-[[[Define future learning]]
+[[Define future learning]]
 
-[[[Recursos de Aprendizaje Digital]]
+[[Recursos de Aprendizaje Digital]]
 
 
 
