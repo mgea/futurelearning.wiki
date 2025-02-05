@@ -33,11 +33,9 @@ Puntos débiles:
 
 * [Enfoque P21](https://github.com/mgea/futurelearning/wiki/Enfoque-P21)
 
-
+<br> 
 
 ### KIT DE APOYO 
 
-
-<br>
 
 * [[Recursos de Aprendizaje Digital]]
