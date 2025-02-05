@@ -8,8 +8,7 @@ Página del colectivo  **Enfoque P21** - https://www.battelleforkids.org/insight
 
 ![Marco P21](https://upload.wikimedia.org/wikipedia/commons/9/95/P21.png)
 
-
-## Pensamiento crítico 4C
+Propuesta: **Pensamiento crítico 4C**
 
 Las 4C es el modelo de educación basado en el siglo XXI
 
@@ -20,19 +19,24 @@ Idea semilla (insight):
 **manejarán herramientas todavía por desarrollar**.
 
 
+Propuesta: [[Las 4 C del aprendizaje]]
+
+Los cimientos del aprendizaje son: 
+
+* [[Pensamiento crítico 4C]]
+
+<br>
+
+* [[Comunicación 4C]]
+
+<br>
+
+* [[Colaboración 4C]]
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/4hands.jpg/220px-4hands.jpg)
 
 
-### Pensamiento crítico 4C
-
-
-
-### Comunicación 4C
-
-
-### Colaboración 4C
-
-
-### Creatividad 4C
+* [[Creatividad 4C]]
+![](https://es.wikipedia.org/wiki/Archivo:Simple_light_bulb_graphic.png)
 
 
 
