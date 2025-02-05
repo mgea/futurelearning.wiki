@@ -18,13 +18,19 @@ Puntos débiles:
 * El contenido "está fuera", hay que "meterlo dentro"
 
 
-### INSIGHT  
+### INSIGHT  (propios) 
 
 * El conocimiento ya no es monolítico
 
 * Importante generar interconexiones del contenido y compartir 
 
 * Importante usar herramientas para generar nuevo conocimiento a partir del existente 
+
+
+### INSIGHT  (descubiertos) 
+
+
+
 
 <br>
 
