@@ -13,7 +13,7 @@ Los Recursos Educativos Abiertos (OER/REA) es una de las tendencias en educació
 	- Open education
 
 
-Recursos destacados (recopilación docente bajo proceso de curación)
+**Recursos destacados y obsoletos** (recopilación docente bajo proceso de curación)
 
 * GRIAL: Guía de heramientas digitales para el docente virtual **(2007)** http://tutoriales.grial.eu/herramientastutor2019/index.html
 
