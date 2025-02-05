@@ -4,9 +4,7 @@
 
 Recurso de [Digital Learning 2025](https://mgea.github.io/content/DigitalLearning.html)
 
-Recursos y reflexiones sobre aprendizaje en Siglo XXI 
-
-Universidad de Granada 
+Reflexiones sobre aprendizaje en Siglo XXI - Universidad de Granada 
 
 [Miguel Gea](https://github.com/mgea) 
 
