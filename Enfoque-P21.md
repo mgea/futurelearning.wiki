@@ -32,12 +32,16 @@ Los cimientos del aprendizaje son:
 <br>
 
 * [[Colaboración 4C]]
+
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/4hands.jpg/220px-4hands.jpg)
 
 
 * [[Creatividad 4C]]
-![](https://es.wikipedia.org/wiki/Archivo:Simple_light_bulb_graphic.png)
 
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Simple_light_bulb_graphic.png/220px-Simple_light_bulb_graphic.png)
+
+
+![](https://media.licdn.com/dms/image/v2/D4D22AQF51-nhtWYTSA/feedshare-shrink_800/feedshare-shrink_800/0/1708685077260?e=2147483647&v=beta&t=VARAkK42BLdhF2f5v-14NdZvMO0Xcyxi60sq-9auysA)
 
 
 Ref: https://pacolorente.es/las-4c-el-modelo-de-educacion-basado-en-el-siglo-xxi/
