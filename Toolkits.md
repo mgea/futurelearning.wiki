@@ -9,8 +9,13 @@
 
 *  **Metodología DESIGN THINKING en Educación** (Pensamiento de diseño)
 
+Videos:
    * es: https://www.youtube.com/watch?v=AI0TZMJ-P44
    * eng: https://www.youtube.com/watch?v=_r0VX-aU_T8
+
+Recursos: https://www.interaction-design.org/literature/topics/design-thinking
+
+
 
 <br>
 
