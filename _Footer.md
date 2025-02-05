@@ -1,8 +1,6 @@
 ![|75](https://github.com/mgea/CRIAv/blob/main/logo_criav75.png)
 
-[Future Learning Wiki](https://github.com/mgea/futurelearning/) 
-
-Recurso de [Digital Learning 2025](https://mgea.github.io/content/DigitalLearning.html)
+[Future Learning Wiki](https://github.com/mgea/futurelearning/), recurso de [Digital Learning 2025](https://mgea.github.io/content/DigitalLearning.html)
 
 Reflexiones sobre aprendizaje en Siglo XXI - Universidad de Granada 
 
