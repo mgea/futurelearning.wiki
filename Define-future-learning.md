@@ -27,9 +27,15 @@ Puntos débiles:
 * Importante usar herramientas para generar nuevo conocimiento a partir del existente 
 
 
+<br> 
+
 ### INSIGHT  (descubiertos) 
 
+* [Enfoque P21](https://github.com/mgea/futurelearning/wiki/Enfoque-P21)
 
+
+
+### KIT DE APOYO 
 
 
 <br>
