@@ -20,11 +20,12 @@ Puntos débiles:
 
 ### INSIGHT  
 
-* [[OER]]
+* El conocimiento ya no es monolítico
+
+* Importante generar interconexiones del contenido y compartir 
+
+* Importante usar herramientas para generar nuevo conocimiento a partir del existente 
+
 <br>
 
-* [[Creative Commons]] 
-
-<br>
-
-* [[Toolkits]]
+* [[Recursos de Aprendizaje Digital]]
