@@ -8,4 +8,7 @@
 [[Creative Commons]]
 
 
-[[Toolkits]]
+[[Toolkits]] para fomentar la creatividad
+
+
+[[Contenido interactivo para la Web]] 
