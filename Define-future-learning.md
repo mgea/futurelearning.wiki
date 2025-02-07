@@ -26,7 +26,7 @@ Puntos débiles:
 
 * Importante usar herramientas para generar nuevo conocimiento a partir del existente 
 
-* ?...
+* Evita herrramientas propietarias (porwepoint) 
 
 <br> 
 
