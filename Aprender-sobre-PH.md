@@ -1,7 +1,5 @@
 ## FORMAS DE APRENDER SOBRE QUíMICA: EL Ph
 
-************
-
 Ejemplo ilustrativo de cómo se puede **aprender sobre un determinado concepto/tema** dependiendo de la **generación de Internet a la que se pertenece**. Previo a la aparición de Internet, la forma más fiable y segura era la consulta de un libro, enciclopedia. La experiencia de la persona experta (maestro/a) que conocía el tema era básica para "orientarte". 
 
 En siguientes generaciones...
